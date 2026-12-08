@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       <div class="site-footer-image">
         <img
-          src="footer.jpg"
+          src="./assets/footer-card.webp"
           alt="ภาพประกอบการแตะบัตรที่เคาน์เตอร์"
         >
       </div>
