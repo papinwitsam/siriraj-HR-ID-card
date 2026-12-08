@@ -27,22 +27,18 @@ const footerHTML = `
     <div class="site-footer-inner">
       <div class="footer-info">
         <strong>Website : Si_HR ID card (ห้องทำบัตรพนักงาน)</strong>
-        <p>ตึกท่านผู้หญิงวิจิตรา | จันทร์, พุธ, ศุกร์ | เวลา 08:30–16:30 น. | โทร. 02-419-7180</p>
-      </div>
-
-      <div class="footer-copy">
-        <div>ฝ่ายทรัพยากรบุคคล คณะแพทยศาสตร์ศิริราชพยาบาล</div>
+        <p>ตึกท่านผู้หญิงวิจิตรา | จันทร์, พุธ, ศุกร์</p>
+        <p>เวลา 08:30–16:30 น. | โทร. 02-419-7180</p>
+        <p>ฝ่ายทรัพยากรบุคคล คณะแพทยศาสตร์ศิริราชพยาบาล</p>
         <div class="visitor-counter-wrap">
-          <span class="visitor-counter-box">
-            ผู้เข้าชมเว็บไซต์:
-            <strong id="visitorCount" class="visitor-number">...</strong>
-            ครั้ง
-          </span>
+          ผู้เข้าชมเว็บไซต์:
+          <strong id="visitorCount" class="visitor-number">...</strong> ครั้ง
         </div>
       </div>
     </div>
   </footer>
 `;
+  
   
   // 3. นำ Navbar และ Footer ไปวางในตำแหน่งที่กำหนดไว้ในแต่ละหน้า
   const headerPlaceholder = document.getElementById('navbar-placeholder');
