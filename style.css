@@ -293,3 +293,39 @@
     font-size: 0.95rem;
   }
 }
+
+.site-footer {
+  --footer-art-height: clamp(190px, 27vw, 340px);
+  background: #0b2b50;
+  color: #fff;
+  padding: 0 20px 24px;
+}
+
+.site-footer::before {
+  content: "";
+  display: block;
+  width: min(100%, 1160px);
+  height: var(--footer-art-height);
+  margin: 0 auto 36px;
+  background-image: url("./assets/footer-card.webp");
+  background-repeat: no-repeat;
+  background-position: center 55%;
+  background-size: cover;
+}
+
+.site-footer-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    --footer-art-height: 190px;
+    padding: 0 14px 20px;
+  }
+
+  .site-footer::before {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+}
