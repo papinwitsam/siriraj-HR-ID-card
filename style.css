@@ -227,105 +227,59 @@
   }
 }
 
-.site-footer {
-  background: #08284a;
-  color: #fff;
-  text-align: center;
-}
-
-.site-footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px 20px;
-}
-
-.site-footer-image {
-  width: 100%;
-  height: clamp(190px, 28vw, 340px);
-  overflow: hidden;
-  margin-bottom: 18px;
-}
-
-.site-footer-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 55%;
-}
-
-.footer-info strong {
-  display: block;
-  line-height: 1.6;
-}
-
-.footer-info p {
-  margin: 5px 0 0;
-  line-height: 1.6;
-}
-
-.footer-copy {
-  display: grid;
-  gap: 7px;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.25);
-  color: #d5e1ec;
-  line-height: 1.6;
-}
-
-.visitor-counter-wrap {
-  margin: 0;
-}
-
-@media (max-width: 600px) {
-  .site-footer-inner {
-    padding-right: 14px;
-    padding-left: 14px;
-  }
-
-  .site-footer-image {
-    height: 190px;
-  }
-
-  .footer-info,
-  .footer-copy {
-    font-size: 0.95rem;
-  }
-}
 
 .site-footer {
-  --footer-art-height: clamp(190px, 27vw, 340px);
-  background: #0b2b50;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  padding: 40px 4%;
   color: #fff;
-  padding: 0 20px 24px;
-}
-
-.site-footer::before {
-  content: "";
-  display: block;
-  width: min(100%, 1160px);
-  height: var(--footer-art-height);
-  margin: 0 auto 36px;
-  background-image: url("footer-card.webp");
+  background-color: #0b2b50;
+  background-image:
+    linear-gradient(90deg, rgba(5, 31, 64, 0.18), transparent 65%),
+    url("https://papinwitsam.github.io/siriraj-HR-ID-card/assets/footer-card.webp");
   background-repeat: no-repeat;
-  background-position: center 55%;
+  background-position: center;
   background-size: cover;
 }
 
 .site-footer-inner {
-  max-width: 1160px;
+  width: min(100%, 1160px);
   margin: 0 auto;
 }
 
-@media (max-width: 600px) {
+.footer-info {
+  width: min(48%, 520px);
+  line-height: 1.7;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.footer-info strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.footer-info p {
+  margin: 4px 0;
+}
+
+.visitor-counter-wrap {
+  margin-top: 8px;
+}
+
+@media (max-width: 650px) {
   .site-footer {
-    --footer-art-height: 190px;
-    padding: 0 14px 20px;
+    min-height: 390px;
+    padding: 24px 16px;
+    background-position: center;
   }
 
-  .site-footer::before {
+  .footer-info {
     width: 100%;
-    margin-bottom: 24px;
+    max-width: 440px;
+    padding: 16px;
+    border-radius: 12px;
+    background: rgba(5, 31, 64, 0.76);
+    font-size: 0.95rem;
   }
 }
