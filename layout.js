@@ -22,17 +22,9 @@ document.addEventListener('DOMContentLoaded', function () {
   `;
 
   // 2. กำหนดโครงสร้าง Footer (พร้อมกล่องตัวนับผู้เข้าชม)
- const footerHTML = `
+const footerHTML = `
   <footer class="site-footer">
     <div class="site-footer-inner">
-
-      <div class="site-footer-image">
-        <img
-          src="footer-card.webp"
-          alt="ภาพประกอบการแตะบัตรที่เคาน์เตอร์"
-        >
-      </div>
-
       <div class="footer-info">
         <strong>Website : Si_HR ID card (ห้องทำบัตรพนักงาน)</strong>
         <p>ตึกท่านผู้หญิงวิจิตรา | จันทร์, พุธ, ศุกร์ | เวลา 08:30–16:30 น. | โทร. 02-419-7180</p>
@@ -48,10 +40,10 @@ document.addEventListener('DOMContentLoaded', function () {
           </span>
         </div>
       </div>
-
     </div>
   </footer>
 `;
+  
   // 3. นำ Navbar และ Footer ไปวางในตำแหน่งที่กำหนดไว้ในแต่ละหน้า
   const headerPlaceholder = document.getElementById('navbar-placeholder');
   if (headerPlaceholder) {
