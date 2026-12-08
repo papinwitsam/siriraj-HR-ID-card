@@ -283,3 +283,62 @@
     font-size: 0.95rem;
   }
 }
+
+/* ลดความสูงส่วน footer */
+.site-footer {
+  min-height: 300px;
+  padding: 26px 4%;
+  background-position: center 56%;
+  background-size: cover;
+}
+
+/* ให้กฎนี้มีผลกับหัวข้อ Website เท่านั้น */
+.site-footer .footer-info > strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* จัดตัวนับเป็นแถบสั้น ไม่ยืดเต็มบรรทัด */
+.site-footer .visitor-counter-wrap {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  background: rgba(4, 27, 53, 0.7);
+  color: #fff;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.site-footer .visitor-counter-wrap .visitor-number {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: 40px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  padding: 0 9px;
+  border: 1px solid rgba(142, 255, 191, 0.3);
+  border-radius: 8px;
+  background: rgba(25, 105, 75, 0.8);
+  color: #8affb9;
+  line-height: 1;
+  text-shadow: none;
+}
+
+@media (max-width: 650px) {
+  .site-footer {
+    min-height: 340px;
+    padding: 24px 16px;
+  }
+
+  .site-footer .footer-info {
+    width: 100%;
+    max-width: 440px;
+  }
+}
