@@ -307,7 +307,7 @@
   width: min(100%, 1160px);
   height: var(--footer-art-height);
   margin: 0 auto 36px;
-  background-image: url("./assets/footer-card.webp");
+  background-image: url("footer-card.webp");
   background-repeat: no-repeat;
   background-position: center 55%;
   background-size: cover;
