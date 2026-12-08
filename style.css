@@ -92,154 +92,19 @@
 
 /* Footer */
 .site-footer {
-  background: #0f5132;
-  color: #e2f1e8;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
   margin-top: 48px;
-  padding: 24px 20px;
-  font-size: 0.88rem;
-}
-
-.site-footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-
-.footer-info p {
-  margin: 4px 0 0;
-  color: #b7d7c5;
-  font-size: 0.82rem;
-}
-
-.footer-copy {
-  font-size: 0.8rem;
-  color: #9ec5b0;
-}
-
-/* Responsive บนมือถือ */
-@media (max-width: 768px) {
-  .site-navbar-inner {
-    height: auto;
-    min-height: 64px;
-    padding: 8px 14px;
-    flex-wrap: wrap;
-  }
-
-  .site-brand-text span {
-    display: none;
-  }
-
-  .site-nav-actions {
-    width: 100%;
-    overflow-x: auto;
-    padding-bottom: 4px;
-  }
-}
-
-
-/* ==========================================
-   แถบแจ้งสถานะเปิด-ปิดห้องทำบัตร & ประกาศด่วน
-   ========================================== */
-.office-status-bar {
-  max-width: 1160px;
-  margin: 18px auto 0;
-  padding: 0 20px;
-}
-
-.office-status-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px 16px;
-  padding: 12px 18px;
-  border-radius: 14px;
-  border: 1px solid #d5e5dc;
-  background: #ffffff;
-  box-shadow: 0 4px 14px rgba(15, 81, 50, 0.06);
-  font-size: 0.95rem;
-}
-
-.office-status-left {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 600;
-}
-
-.status-dot {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
-/* สถานะ: เปิดให้บริการ (สีเขียว) */
-.office-status-card.is-open {
-  background: #eef9f2;
-  border-color: #b7dfc7;
-  color: #0f5132;
-}
-.office-status-card.is-open .status-dot {
-  background: #16a34a;
-  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.2);
-}
-
-/* สถานะ: พักเที่ยง (สีส้ม) */
-.office-status-card.is-break {
-  background: #fff8eb;
-  border-color: #f3d59b;
-  color: #855808;
-}
-.office-status-card.is-break .status-dot {
-  background: #f59e0b;
-  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2);
-}
-
-/* สถานะ: ปิดทำการ / ประกาศพิเศษ (สีแดง) */
-.office-status-card.is-closed {
-  background: #fef2f2;
-  border-color: #fecaca;
-  color: #991b1b;
-}
-.office-status-card.is-closed .status-dot {
-  background: #dc2626;
-  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.18);
-}
-
-.office-status-schedule {
-  font-size: 0.86rem;
-  opacity: 0.88;
-}
-
-@media (max-width: 768px) {
-  .office-status-bar {
-    padding: 0 12px;
-    margin-top: 14px;
-  }
-  .office-status-card {
-    padding: 12px 14px;
-    font-size: 0.9rem;
-  }
-}
-
-
-.site-footer {
-  min-height: 280px;
-  display: flex;
-  align-items: center;
-  padding: 40px 4%;
+  padding: 26px 4%;
   color: #fff;
+  font-size: 0.88rem;
   background-color: #0b2b50;
   background-image:
     linear-gradient(90deg, rgba(5, 31, 64, 0.18), transparent 65%),
     url("https://papinwitsam.github.io/siriraj-HR-ID-card/footer-card.webp");
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center 56%;
   background-size: cover;
 }
 
@@ -254,52 +119,19 @@
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }
 
-.footer-info strong {
+/* ใช้เฉพาะหัวข้อ Website ไม่ให้ไปจับตัวเลขผู้เข้าชม */
+.footer-info > strong {
   display: block;
   margin-bottom: 8px;
 }
 
 .footer-info p {
   margin: 4px 0;
+  color: #b7d7c5;
+  font-size: 0.82rem;
 }
 
 .visitor-counter-wrap {
-  margin-top: 8px;
-}
-
-@media (max-width: 650px) {
-  .site-footer {
-    min-height: 390px;
-    padding: 24px 16px;
-    background-position: center;
-  }
-
-  .footer-info {
-    width: 100%;
-    max-width: 440px;
-    padding: 16px;
-    border-radius: 12px;
-    background: rgba(5, 31, 64, 0.76);
-    font-size: 0.95rem;
-  }
-}
-
-/* ลดความสูงส่วน footer */
-.site-footer {
-  min-height: 300px;
-  padding: 26px 4%;
-  background-position: center 56%;
-  background-size: cover;
-}
-
-/* ให้กฎนี้มีผลกับหัวข้อ Website เท่านั้น */
-.site-footer .footer-info > strong {
-  display: block;
-  margin-bottom: 8px;
-}
-
-/* จัดตัวนับเป็นแถบสั้น ไม่ยืดเต็มบรรทัด */
-.site-footer .visitor-counter-wrap {
   display: inline-flex;
   width: fit-content;
   align-items: center;
@@ -314,14 +146,14 @@
   white-space: nowrap;
 }
 
-.site-footer .visitor-counter-wrap .visitor-number {
-  display: inline-flex !important;
-  width: auto !important;
+.visitor-counter-wrap .visitor-number {
+  display: inline-flex;
+  width: auto;
   min-width: 40px;
   height: 30px;
   align-items: center;
   justify-content: center;
-  margin: 0 !important;
+  margin: 0;
   padding: 0 9px;
   border: 1px solid rgba(142, 255, 191, 0.3);
   border-radius: 8px;
@@ -335,10 +167,15 @@
   .site-footer {
     min-height: 340px;
     padding: 24px 16px;
+    background-position: center;
   }
 
-  .site-footer .footer-info {
+  .footer-info {
     width: 100%;
     max-width: 440px;
+    padding: 16px;
+    border-radius: 12px;
+    background: rgba(5, 31, 64, 0.76);
+    font-size: 0.95rem;
   }
 }
